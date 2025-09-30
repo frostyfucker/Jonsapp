@@ -1,0 +1,7 @@
+{
+  "name": "AI Market Scanner",
+  "description": "Use your camera to identify any object, verify it, and instantly find its market value and listings across the web. Then, generate a new marketplace listing for it.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
